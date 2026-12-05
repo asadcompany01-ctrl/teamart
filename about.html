@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us, FAQs & Order Tracking — TEA Mart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="about">
+  <div id="siteHeaderMount"></div>
+
+  <div class="breadcrumb-bar">
+    <div class="container">
+      <ul class="breadcrumb-list">
+        <li><a href="index.html">Home</a></li>
+        <li><i class="fa-solid fa-chevron-right" style="font-size:10px;"></i></li>
+        <li><strong>About TEA Mart</strong></li>
+      </ul>
+    </div>
+  </div>
+
+  <section class="section-py">
+    <div class="container" style="max-width:960px;">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-accent-bar"></span>
+          <h1 class="section-title">About TEA Mart Global Marketplace</h1>
+        </div>
+      </div>
+      <p style="font-size:15.5px;color:#475569;line-height:1.75;margin-bottom:28px;">
+        TEA Mart connects shoppers worldwide with vetted independent brands and flagship manufacturers across 12 core retail categories. Every order is backed by our 30-day Buyer Protection guarantee, transparent vendor ratings, and real-time order tracking.
+      </p>
+
+      <!-- ORDER TRACKING -->
+      <div id="tracking" style="background:#F4F5F7;border:1px solid #E5E7EB;border-radius:16px;padding:28px;margin-bottom:36px;">
+        <h2 style="font-size:20px;font-weight:800;margin-bottom:8px;"><i class="fa-solid fa-truck-fast" style="color:#FF252D;"></i> Live Order Tracking</h2>
+        <p style="font-size:14px;color:#64748B;margin-bottom:16px;">Enter your TEA Mart order ID (e.g., TM-849210) to view shipment status.</p>
+        <form id="orderTrackingForm" style="display:flex;gap:12px;flex-wrap:wrap;">
+          <input type="text" id="trackOrderId" class="form-control" placeholder="Order ID (e.g. TM-849210)" style="max-width:320px;" required>
+          <button type="submit" class="btn btn-primary">Track Package</button>
+        </form>
+        <div id="trackingResultBox" style="display:none;"></div>
+      </div>
+
+      <!-- FAQS -->
+      <div id="faqs" style="margin-bottom:36px;">
+        <h2 style="font-size:20px;font-weight:800;margin-bottom:16px;">Frequently Asked Questions</h2>
+        <div style="display:grid;gap:14px;">
+          <div style="border:1px solid #E5E7EB;border-radius:12px;padding:18px;">
+            <h3 style="font-size:15.5px;font-weight:700;margin-bottom:6px;">How do I qualify for Free Shipping?</h3>
+            <p style="font-size:14px;color:#64748B;">All orders with a subtotal of $75 or more automatically receive free express shipping at checkout.</p>
+          </div>
+          <div style="border:1px solid #E5E7EB;border-radius:12px;padding:18px;">
+            <h3 style="font-size:15.5px;font-weight:700;margin-bottom:6px;">What is TEA Mart's return policy?</h3>
+            <p style="font-size:14px;color:#64748B;">You can return any unused item in its original packaging within 30 days of delivery for a full refund or exchange.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- VENDORS & BLOG -->
+      <div id="vendors" style="border:1px solid #E5E7EB;border-radius:12px;padding:24px;">
+        <h2 style="font-size:20px;font-weight:800;margin-bottom:8px;">Sell on TEA Mart</h2>
+        <p style="font-size:14px;color:#64748B;margin-bottom:14px;">Join over 1,400 verified merchants reaching global customers with zero listing fees.</p>
+        <a href="contact.html" class="btn btn-dark btn-sm">Apply as a Vendor</a>
+      </div>
+    </div>
+  </section>
+
+  <div id="siteFooterMount"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+</html>

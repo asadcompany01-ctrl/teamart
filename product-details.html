@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details — TEA Mart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="product-details">
+  <div id="siteHeaderMount"></div>
+
+  <div class="breadcrumb-bar">
+    <div class="container">
+      <ul class="breadcrumb-list">
+        <li><a href="index.html">Home</a></li>
+        <li><i class="fa-solid fa-chevron-right" style="font-size:10px;"></i></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><i class="fa-solid fa-chevron-right" style="font-size:10px;"></i></li>
+        <li><strong id="pdBreadcrumbTitle">Product Details</strong></li>
+      </ul>
+    </div>
+  </div>
+
+  <section class="section-py">
+    <div class="container">
+      <div id="productDetailsMount"></div>
+
+      <div style="margin-top:64px;">
+        <div class="section-header">
+          <div class="section-title-group">
+            <span class="section-accent-bar"></span>
+            <h2 class="section-title">Related Marketplace Products</h2>
+          </div>
+          <a href="shop.html" class="view-all-link">View More <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="products-grid-4" id="relatedProductsGrid"></div>
+      </div>
+    </div>
+  </section>
+
+  <div id="siteFooterMount"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+</html>

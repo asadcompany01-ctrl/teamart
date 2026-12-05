@@ -1,0 +1,27 @@
+/* ==========================================================================
+   TEA Mart Keyframe Animations & Interactive Micro-Transitions
+   ========================================================================== */
+
+@keyframes fadeUpIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUpIn 0.38s ease both;
+}
+
+@keyframes pulseBadge {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+}
+
+.action-badge {
+  animation: pulseBadge 3s infinite ease-in-out;
+}

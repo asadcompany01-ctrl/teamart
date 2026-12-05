@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop All Products — TEA Mart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="shop">
+  <div id="siteHeaderMount"></div>
+
+  <div class="breadcrumb-bar">
+    <div class="container">
+      <ul class="breadcrumb-list">
+        <li><a href="index.html">Home</a></li>
+        <li><i class="fa-solid fa-chevron-right" style="font-size:10px;"></i></li>
+        <li><strong>Marketplace Shop</strong></li>
+      </ul>
+    </div>
+  </div>
+
+  <section class="section-py">
+    <div class="container">
+      <div class="shop-layout">
+        <aside class="filter-sidebar">
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;">
+            <h2 style="font-size:17px;font-weight:800;">Filter Products</h2>
+            <button type="button" id="resetFiltersBtn" style="font-size:12.5px;font-weight:700;color:#FF252D;">Reset All</button>
+          </div>
+
+          <div class="filter-group">
+            <div class="filter-title">Categories</div>
+            <div id="shopCategoryFilters"></div>
+          </div>
+
+          <div class="filter-group">
+            <div class="filter-title">Max Price: <span id="shopPriceValue" style="color:#FF252D;">$2000.00</span></div>
+            <input type="range" id="shopPriceRange" min="20" max="2000" step="10" value="2000" style="width:100%;accent-color:#FF252D;">
+          </div>
+
+          <div class="filter-group">
+            <div class="filter-title">Special Offers</div>
+            <label class="filter-check-item">
+              <input type="checkbox" id="saleOnlyFilter"> On Sale / Discounted Only
+            </label>
+          </div>
+
+          <div class="filter-group">
+            <div class="filter-title">Minimum Rating</div>
+            <label class="filter-check-item"><input type="radio" name="ratingFilter" value="0" checked> All Ratings</label>
+            <label class="filter-check-item"><input type="radio" name="ratingFilter" value="4.8"> 4.8 ★ & above</label>
+            <label class="filter-check-item"><input type="radio" name="ratingFilter" value="4.5"> 4.5 ★ & above</label>
+          </div>
+        </aside>
+
+        <div>
+          <div class="shop-toolbar">
+            <div id="shopResultCount" style="font-size:14px;font-weight:700;">Showing products</div>
+            <div style="display:flex;align-items:center;gap:10px;">
+              <label for="shopSortSelect" style="font-size:13px;color:#64748B;font-weight:600;">Sort by:</label>
+              <select id="shopSortSelect" class="form-control" style="width:auto;padding:7px 12px;font-size:13px;">
+                <option value="featured">Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="newest">Newest Arrivals</option>
+                <option value="rating">Highest Rated</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="products-grid-4" id="shopProductsGrid" style="grid-template-columns:repeat(3, 1fr);"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="siteFooterMount"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+</html>

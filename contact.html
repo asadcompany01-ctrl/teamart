@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Support — TEA Mart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="contact">
+  <div id="siteHeaderMount"></div>
+
+  <div class="breadcrumb-bar">
+    <div class="container">
+      <ul class="breadcrumb-list">
+        <li><a href="index.html">Home</a></li>
+        <li><i class="fa-solid fa-chevron-right" style="font-size:10px;"></i></li>
+        <li><strong>Contact Us</strong></li>
+      </ul>
+    </div>
+  </div>
+
+  <section class="section-py">
+    <div class="container" style="max-width:760px;">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-accent-bar"></span>
+          <h1 class="section-title">Contact Customer Support</h1>
+        </div>
+      </div>
+
+      <form id="contactForm" style="background:#fff;border:1px solid #E5E7EB;border-radius:16px;padding:30px;box-shadow:0 4px 12px rgba(15,23,42,0.05);">
+        <div class="form-group">
+          <label class="form-label" for="cName">Full Name</label>
+          <input type="text" id="cName" class="form-control" placeholder="Enter your full name" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="cEmail">Email Address</label>
+          <input type="email" id="cEmail" class="form-control" placeholder="you@example.com" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="cSubject">Topic</label>
+          <select id="cSubject" class="form-control">
+            <option>Order Status & Shipping</option>
+            <option>Returns & Refunds</option>
+            <option>Vendor Application</option>
+            <option>General Inquiry</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="cMessage">Message</label>
+          <textarea id="cMessage" rows="5" class="form-control" placeholder="How can we help you today?" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <div id="siteFooterMount"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+</html>

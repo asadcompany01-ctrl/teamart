@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TEA Mart — Global Multi-Vendor Online Marketplace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="home">
+  <div id="siteHeaderMount"></div>
+
+  <!-- HERO SLIDER & PROMO SIDE BANNERS -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-slider" id="heroSliderBox">
+          <div class="hero-slides-track">
+            <div class="hero-slide slide-theme-1 active">
+              <div class="slide-content">
+                <span class="slide-kicker"><i class="fa-solid fa-bolt"></i> Mega Electronics Sale</span>
+                <h1 class="slide-title">Next-Gen Audio & Flagship Tech</h1>
+                <p class="slide-desc">Upgrade your studio, desk, and daily carry with verified global tech brands at unbeatable flash prices.</p>
+                <div class="slide-offer-row">
+                  <div class="slide-discount-box">
+                    <span class="slide-discount-label">Save Up To</span>
+                    <span class="slide-discount-val">45% OFF</span>
+                  </div>
+                  <a href="shop.html?category=electronics" class="btn btn-primary">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+              </div>
+              <div class="slide-visual">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=650&q=80" alt="Wireless Studio Headphones">
+                <div class="slide-sticker"><span>HOT</span><span>-45%</span></div>
+              </div>
+            </div>
+
+            <div class="hero-slide slide-theme-2">
+              <div class="slide-content">
+                <span class="slide-kicker"><i class="fa-solid fa-shirt"></i> New Season Arrival</span>
+                <h2 class="slide-title">Modern Fashion & Streetwear Edit</h2>
+                <p class="slide-desc">Discover curated seasonal styles, organic essentials, and luxury accessories from independent designers.</p>
+                <div class="slide-offer-row">
+                  <div class="slide-discount-box">
+                    <span class="slide-discount-label">Starting At</span>
+                    <span class="slide-discount-val">$28.50</span>
+                  </div>
+                  <a href="shop.html?category=fashion" class="btn btn-dark">Explore Fashion <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+              </div>
+              <div class="slide-visual">
+                <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=650&q=80" alt="Tailored Linen Blazer">
+                <div class="slide-sticker"><span>NEW</span><span>2026</span></div>
+              </div>
+            </div>
+
+            <div class="hero-slide slide-theme-3">
+              <div class="slide-content">
+                <span class="slide-kicker"><i class="fa-solid fa-gamepad"></i> Pro Gaming Hub</span>
+                <h2 class="slide-title">Consoles, OLED Handhelds & Gear</h2>
+                <p class="slide-desc">Level up your setup with high-refresh displays, tactile mechanical keyboards, and wireless controllers.</p>
+                <div class="slide-offer-row">
+                  <div class="slide-discount-box">
+                    <span class="slide-discount-label">Bundle Deal</span>
+                    <span class="slide-discount-val">-$80</span>
+                  </div>
+                  <a href="shop.html?category=gaming" class="btn btn-primary">Shop Gaming <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+              </div>
+              <div class="slide-visual">
+                <img src="https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?auto=format&fit=crop&w=650&q=80" alt="Wireless Gaming Controller">
+                <div class="slide-sticker"><span>TOP</span><span>DEAL</span></div>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" class="slider-arrow slider-prev" id="heroPrevBtn" aria-label="Previous Slide"><i class="fa-solid fa-chevron-left"></i></button>
+          <button type="button" class="slider-arrow slider-next" id="heroNextBtn" aria-label="Next Slide"><i class="fa-solid fa-chevron-right"></i></button>
+          <div class="slider-dots">
+            <button type="button" class="slider-dot active" aria-label="Slide 1"></button>
+            <button type="button" class="slider-dot" aria-label="Slide 2"></button>
+            <button type="button" class="slider-dot" aria-label="Slide 3"></button>
+          </div>
+        </div>
+
+        <div class="hero-side-banners">
+          <div class="side-promo-card side-promo-1">
+            <div>
+              <span class="side-promo-tag">Smart Wearables</span>
+              <h3 class="side-promo-title">ChronoPulse AMOLED Watch</h3>
+              <div class="side-promo-price">Now <strong>$149.00</strong></div>
+              <a href="product-details.html?id=131" class="btn btn-primary btn-sm">Buy Now</a>
+            </div>
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=300&q=80" alt="Smartwatch" class="side-promo-img">
+          </div>
+
+          <div class="side-promo-card side-promo-2">
+            <div>
+              <span class="side-promo-tag">Home Barista</span>
+              <h3 class="side-promo-title">15-Bar Espresso Maker</h3>
+              <div class="side-promo-price">Save $60 • <strong>$189.00</strong></div>
+              <a href="product-details.html?id=123" class="btn btn-primary btn-sm">Shop Deal</a>
+            </div>
+            <img src="https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?auto=format&fit=crop&w=300&q=80" alt="Espresso Machine" class="side-promo-img">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRENDING PRODUCTS TICKER -->
+  <div class="trending-ticker-wrap">
+    <div class="container">
+      <div class="trending-bar">
+        <div class="trending-label"><i class="fa-solid fa-fire"></i> Trending Now</div>
+        <div class="trending-scroll" id="trendingTickerTrack"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 12 CIRCULAR CATEGORIES -->
+  <section class="section-py">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-accent-bar"></span>
+          <div>
+            <h2 class="section-title">Shop by Popular Categories</h2>
+            <p class="section-subtitle">Explore 2,000+ verified products across 12 departments</p>
+          </div>
+        </div>
+        <a href="shop.html" class="view-all-link">Browse All Categories <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="categories-circle-grid" id="circularCategoriesGrid"></div>
+    </div>
+  </section>
+
+  <!-- FEATURED SHOPPING DEALS -->
+  <section class="section-py section-bg-grey" id="featuredDealsSection">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-accent-bar"></span>
+          <div>
+            <h2 class="section-title">Featured Shopping Deals</h2>
+            <p class="section-subtitle">Limited-time flash offers updated daily</p>
+          </div>
+        </div>
+        <div class="deals-tabs">
+          <button type="button" class="deal-tab-btn active" data-deal-tab="fashion">Fashion Clothing</button>
+          <button type="button" class="deal-tab-btn" data-deal-tab="gaming">Games & Consoles</button>
+          <button type="button" class="deal-tab-btn" data-deal-tab="headphones">Headphones & Audio</button>
+        </div>
+      </div>
+
+      <div class="featured-deals-layout">
+        <aside class="deals-promo-box">
+          <div>
+            <span class="deals-promo-badge">Deal of the Week</span>
+            <h3 class="deals-promo-title">Flash Sale Ends Soon!</h3>
+            <p class="deals-promo-sub">Grab extra up to 45% off top-rated marketplace bestsellers before the timer hits zero.</p>
+            <div class="countdown-box">
+              <div class="countdown-unit"><span class="countdown-num" id="cdDays">03</span><span class="countdown-lbl">Days</span></div>
+              <div class="countdown-unit"><span class="countdown-num" id="cdHours">14</span><span class="countdown-lbl">Hours</span></div>
+              <div class="countdown-unit"><span class="countdown-num" id="cdMins">42</span><span class="countdown-lbl">Mins</span></div>
+              <div class="countdown-unit"><span class="countdown-num" id="cdSecs">00</span><span class="countdown-lbl">Secs</span></div>
+            </div>
+          </div>
+          <div>
+            <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=500&q=80" alt="Creator Laptop Deal" class="deals-promo-img">
+            <a href="shop.html?sale=1" class="btn btn-primary" style="width:100%;">View All Flash Deals <i class="fa-solid fa-bolt"></i></a>
+          </div>
+        </aside>
+        <div class="deals-products-grid" id="featuredDealsGrid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED BRANDS & WEEKLY TOP 10 -->
+  <section class="section-py">
+    <div class="container">
+      <div class="brands-bestsellers-grid">
+        <div>
+          <div class="section-header">
+            <div class="section-title-group">
+              <span class="section-accent-bar"></span>
+              <h2 class="section-title">Featured Brands</h2>
+            </div>
+          </div>
+          <div class="featured-brands-col">
+            <div class="brand-banner-card">
+              <div>
+                <span class="badge badge-sale" style="margin-bottom:8px;">Official Store</span>
+                <h3 class="brand-offer-title">Voltix Audio & Tech</h3>
+                <p class="brand-offer-sub">Up to 35% off ANC headphones & smart TVs</p>
+                <a href="shop.html?category=electronics" class="btn btn-outline btn-sm">Visit Store</a>
+              </div>
+              <img src="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=250&q=80" alt="Voltix" class="brand-thumb">
+            </div>
+
+            <div class="brand-banner-card">
+              <div>
+                <span class="badge badge-new" style="margin-bottom:8px;">Verified Partner</span>
+                <h3 class="brand-offer-title">Aurelia Studio Fashion</h3>
+                <p class="brand-offer-sub">Organic essentials & linen tailoring from $46</p>
+                <a href="shop.html?category=fashion" class="btn btn-outline btn-sm">Visit Store</a>
+              </div>
+              <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=250&q=80" alt="Aurelia" class="brand-thumb">
+            </div>
+
+            <div class="brand-banner-card">
+              <div>
+                <span class="badge badge-hot" style="margin-bottom:8px;">Top Rated</span>
+                <h3 class="brand-offer-title">Nordic Nest Living</h3>
+                <p class="brand-offer-sub">Modern furniture, lamps & espresso machines</p>
+                <a href="shop.html?category=home" class="btn btn-outline btn-sm">Visit Store</a>
+              </div>
+              <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?auto=format&fit=crop&w=250&q=80" alt="Nordic Nest" class="brand-thumb">
+            </div>
+          </div>
+        </div>
+
+        <div class="top10-panel">
+          <div class="section-header" style="margin-bottom:16px;">
+            <div class="section-title-group">
+              <span class="section-accent-bar"></span>
+              <div>
+                <h2 class="section-title">Weekly Top 10 Best Sellers</h2>
+                <p class="section-subtitle">Most purchased items across TEA Mart this week</p>
+              </div>
+            </div>
+            <a href="shop.html" class="view-all-link">See All <i class="fa-solid fa-chevron-right"></i></a>
+          </div>
+          <div class="top10-grid" id="weeklyTop10Grid"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DUAL PROMOTIONAL BANNERS -->
+  <section class="section-py" style="padding-top:10px;">
+    <div class="container">
+      <div class="dual-banners-grid">
+        <div class="promo-wide-banner promo-wide-1">
+          <div>
+            <span class="promo-wide-tag">Creator Workstation</span>
+            <h3 class="promo-wide-title">OLED Ultrabooks & Pro Accessories</h3>
+            <p class="promo-wide-desc">Save $250 on select ZenBook Creator laptops with free express delivery.</p>
+            <a href="shop.html?category=computers" class="btn btn-primary btn-sm">Shop Laptops</a>
+          </div>
+          <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=400&q=80" alt="Laptop" class="promo-wide-img">
+        </div>
+
+        <div class="promo-wide-banner promo-wide-2">
+          <div>
+            <span class="promo-wide-tag">Artisan Pantry</span>
+            <h3 class="promo-wide-title">Organic Coffee, Matcha & Olive Oil</h3>
+            <p class="promo-wide-desc">Freshly harvested single-origin pantry staples delivered straight to your kitchen.</p>
+            <a href="shop.html?category=grocery" class="btn btn-dark btn-sm">Shop Grocery</a>
+          </div>
+          <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=400&q=80" alt="Coffee" class="promo-wide-img">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORY SHOWCASES -->
+  <section class="section-py section-bg-grey">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-accent-bar"></span>
+          <h2 class="section-title">Fashion, Apparel & Footwear</h2>
+        </div>
+        <a href="shop.html?category=fashion" class="view-all-link">View All Fashion <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="products-grid-4" id="gridFashionSection"></div>
+    </div>
+  </section>
+
+  <section class="section-py">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-accent-bar"></span>
+          <h2 class="section-title">Electronics, Laptops & Cameras</h2>
+        </div>
+        <a href="shop.html?category=electronics" class="view-all-link">View All Electronics <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="products-grid-4" id="gridElectronicsSection"></div>
+    </div>
+  </section>
+
+  <section class="section-py section-bg-grey">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-accent-bar"></span>
+          <h2 class="section-title">Home Living & Interior Decor</h2>
+        </div>
+        <a href="shop.html?category=home" class="view-all-link">View All Home <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="products-grid-4" id="gridHomeSection"></div>
+    </div>
+  </section>
+
+  <section class="section-py">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-accent-bar"></span>
+          <h2 class="section-title">Smartphones & Mobile Gear</h2>
+        </div>
+        <a href="shop.html?category=mobiles" class="view-all-link">View All Mobiles <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="products-grid-4" id="gridMobileSection"></div>
+    </div>
+  </section>
+
+  <section class="section-py section-bg-grey">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-accent-bar"></span>
+          <h2 class="section-title">Beauty, Watches & Fine Jewelry</h2>
+        </div>
+        <a href="shop.html?category=beauty" class="view-all-link">View All Beauty <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="products-grid-4" id="gridBeautySection"></div>
+    </div>
+  </section>
+
+  <section class="section-py">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-accent-bar"></span>
+          <h2 class="section-title">Grocery & Daily Gourmet Needs</h2>
+        </div>
+        <a href="shop.html?category=grocery" class="view-all-link">View All Grocery <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="products-grid-4" id="gridGrocerySection"></div>
+    </div>
+  </section>
+
+  <!-- VALUE PROPOSITION STRIP -->
+  <section class="trust-strip">
+    <div class="container">
+      <div class="trust-grid">
+        <div class="trust-item">
+          <div class="trust-icon"><i class="fa-solid fa-truck-fast"></i></div>
+          <div>
+            <div class="trust-title">Free Worldwide Shipping</div>
+            <div class="trust-desc">On all marketplace orders over $75</div>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon"><i class="fa-solid fa-rotate-left"></i></div>
+          <div>
+            <div class="trust-title">30-Day Money Back</div>
+            <div class="trust-desc">Hassle-free returns & buyer protection</div>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <div>
+            <div class="trust-title">100% Secure Payment</div>
+            <div class="trust-desc">256-bit SSL encrypted checkout</div>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon"><i class="fa-solid fa-headset"></i></div>
+          <div>
+            <div class="trust-title">24/7 Customer Support</div>
+            <div class="trust-desc">Dedicated help desk & live tracking</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="siteFooterMount"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
